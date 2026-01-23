@@ -35,7 +35,7 @@ openai==0.27.1
 packaging==23.0
 pandas==1.5.3
 Pillow==9.4.0
-protobuf==3.20.3
+protobuf==7.34.0rc1
 psycopg2-binary==2.9.5
 pyarrow==11.0.0
 pydantic==1.10.7
